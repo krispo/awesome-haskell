@@ -287,6 +287,7 @@ An auxiliary list of awesome Haskell links, frameworks, libraries and software. 
 * [Testing and Verification](https://wiki.haskell.org/Web/Testing_and_Verification) - Official Website Resources.
 * [CMS](https://wiki.haskell.org/Web/Content_Management) - Official Website Resources for Content Management Systems (CMS).
 * [IHP: Integrated Haskell Platform](https://ihp.digitallyinduced.com/) - The best way to get started with haskell web dev.
+* [Haskavel](https://georgebuilds.github.io/haskavel/guide/getting-started.html) - Build server-rendered Haskell apps with typed routes and SQLite or PostgreSQL.
     ---
 * [Web](http://hackage.haskell.org/packages/#cat:Web) - a collaborative Hackage list of frameworks, libraries, ...
 
