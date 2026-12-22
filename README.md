@@ -386,6 +386,7 @@ An auxiliary list of awesome Haskell links, frameworks, libraries and software. 
 * [The Haskell Programming Language](https://wiki.haskell.org/Haskell) - Haskell wiki.
 * [Try Haskell](http://tryhaskell.org/) - Haskell Online.
 * [School of Haskell](https://www.schoolofhaskell.com/) - Learning Haskell.
+* [Install Haskell with GHCup](https://coldwa.st/e/blog/2026-06-14-ghcup-install-haskell.html) - step-by-step toolchain setup guide (GHC, Cabal, Stack, HLS).
 
 ## Bloggers
 
