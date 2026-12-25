@@ -339,6 +339,7 @@ An auxiliary list of awesome Haskell links, frameworks, libraries and software. 
 * [Gentoo](http://hackage.haskell.org/packages/#cat:Gentoo) - a collaborative Hackage list.
 * [Linux](http://hackage.haskell.org/packages/#cat:Linux) - a collaborative Hackage list.
 * [System](http://hackage.haskell.org/packages/#cat:System) - a collaborative Hackage list.
+* [USBview HS](https://github.com/poise52/USBview-HS) - a USB inspector for macOS with a Haskell engine and command-line tool that read the USB topology from the I/O Registry.
 
 ## Platforms
 
