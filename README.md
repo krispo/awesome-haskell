@@ -235,6 +235,7 @@ An auxiliary list of awesome Haskell links, frameworks, libraries and software. 
 
 * [Editors written in Haskell](https://wiki.haskell.org/Applications_and_libraries/Editors) - Official Website Resources.
 * [editors for Haskell](https://wiki.haskell.org/Editors) - Official Website Resources.
+* [Flexible Haskell](https://plugins.jetbrains.com/plugin/30630-flexible-haskell) - Haskell plugin for IntelliJ IDEA and the other JetBrains IDEs, with completion, a GHCi REPL, a debugger and Cabal support (commercial, free trial).
 
 ## Extensions
 
